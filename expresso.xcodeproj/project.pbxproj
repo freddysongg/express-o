@@ -6,13 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B687C9072EDD56FF00D69C27 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = B687C9062EDD56FF00D69C27 /* Supabase */; };
+		B687C90A2EDD571800D69C27 /* Pow in Frameworks */ = {isa = PBXBuildFile; productRef = B687C9092EDD571800D69C27 /* Pow */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		B687C89C2EDD551500D69C27 /* expresso.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = expresso.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B687C90B2EDD58EB00D69C27 /* Exceptions for "expresso" folder in "expresso" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/Info.plist,
+			);
+			target = B687C89B2EDD551500D69C27 /* expresso */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		B687C89E2EDD551500D69C27 /* expresso */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B687C90B2EDD58EB00D69C27 /* Exceptions for "expresso" folder in "expresso" target */,
+			);
 			path = expresso;
 			sourceTree = "<group>";
 		};
@@ -23,6 +41,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B687C9072EDD56FF00D69C27 /* Supabase in Frameworks */,
+				B687C90A2EDD571800D69C27 /* Pow in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +85,8 @@
 			);
 			name = expresso;
 			packageProductDependencies = (
+				B687C9062EDD56FF00D69C27 /* Supabase */,
+				B687C9092EDD571800D69C27 /* Pow */,
 			);
 			productName = expresso;
 			productReference = B687C89C2EDD551500D69C27 /* expresso.app */;
@@ -94,6 +116,10 @@
 			);
 			mainGroup = B687C8932EDD551500D69C27;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B687C9052EDD56FF00D69C27 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+				B687C9082EDD571800D69C27 /* XCRemoteSwiftPackageReference "Pow" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B687C89D2EDD551500D69C27 /* Products */;
 			projectDirPath = "";
@@ -255,7 +281,12 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = expresso/Resources/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "express-o needs camera access to photograph your coffee beans and brews";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "express-o needs photo library access to save brew photos";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -265,11 +296,14 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -285,7 +319,12 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = expresso/Resources/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "express-o needs camera access to photograph your coffee beans and brews";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "express-o needs photo library access to save brew photos";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -295,11 +334,14 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -325,6 +367,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B687C9052EDD56FF00D69C27 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+		B687C9082EDD571800D69C27 /* XCRemoteSwiftPackageReference "Pow" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/EmergeTools/Pow";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.5;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B687C9062EDD56FF00D69C27 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B687C9052EDD56FF00D69C27 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		B687C9092EDD571800D69C27 /* Pow */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B687C9082EDD571800D69C27 /* XCRemoteSwiftPackageReference "Pow" */;
+			productName = Pow;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B687C8942EDD551500D69C27 /* Project object */;
 }
