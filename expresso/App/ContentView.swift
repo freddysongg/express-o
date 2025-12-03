@@ -39,7 +39,7 @@ struct ContentView: View {
                 tabs: [
                     GlassTabItem(icon: "cup.and.saucer", label: "Brews", tag: 0),
                     GlassTabItem(icon: "leaf", label: "Beans", tag: 1),
-                    GlassTabItem(icon: "building.2", label: "Roasters", tag: 2),
+                    GlassTabItem(icon: "flame", label: "Roasters", tag: 2),
                     GlassTabItem(icon: "wrench.and.screwdriver", label: "Tools", tag: 3)
                 ]
             )
@@ -154,7 +154,7 @@ struct BrewsHomeView: View {
                 Spacer()
 
                 HStack(spacing: 8) {
-                    GlassCircleButton(icon: "line.3.horizontal.decrease.circle", size: 44, iconScale: 1.4) {
+                    GlassCircleButton(icon: "funnel", size: 44, iconScale: 1.4) {
                         showingFilter = true
                     }
                     
